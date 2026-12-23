@@ -2,6 +2,8 @@
 
 A Streamlit web app that detects roads in satellite images using a deep learning segmentation model, and shows the result on an interactive map. Built as part of the SIR (Smart Infrastructure and Roads) project in the SDAIA T5 x Tuwaiq Academy Data Science & AI program (2024), to help visualize up-to-date road networks for smart city planning.
 
+![SIR app: satellite image and detected roads on a split map](sir-app-demo.png)
+
 ## What it does
 
 1. The user uploads a satellite image (GeoTIFF).
@@ -11,6 +13,12 @@ A Streamlit web app that detects roads in satellite images using a deep learning
 5. The original image and the detected roads are shown side by side on a split-panel map, so the user can compare them.
 
 If no image is uploaded, the app loads a sample image and its prediction.
+
+## Results
+
+Predicted road masks from a simple and a larger model, compared with the original mask and the satellite image:
+
+![Model results compared with the original mask](sir-model-results.png)
 
 ## Tech stack
 
