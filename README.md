@@ -27,9 +27,9 @@ Predicted road masks from a simple and a larger model, compared with the origina
 - Rasterio and GDAL for reading and writing GeoTIFF files
 - Streamlit and leafmap for the web app and the interactive map
 
-## My contribution
+## Team and my role
 
-I built the project end to end: preparing the satellite image data, training the U-Net road segmentation model, writing the prediction and GeoTIFF export pipeline, and building the Streamlit app that displays the results on the map.
+SIR was a team project of four members. We worked on all stages together, and each member experimented with a different modeling approach before we compared the results. I took part across the whole pipeline: preparing the satellite image data, training and comparing segmentation models, the prediction and GeoTIFF export step, and the Streamlit app.
 
 ## Run locally
 
